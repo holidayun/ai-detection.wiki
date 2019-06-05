@@ -1,6 +1,6 @@
-### 1.格式说明
-* 本项目API按照Restful标准编写，参考 RESTful API 设计指南
-* API的基本返回格式如下： ①正常的列表结果
+### 1.격식 설명
+* 본 프로젝트API는 Restful기준으로 편집된것 임.RESTful API 설계가이드 참조 바람.
+* API 리턴격식은 아래와 같음： ①정상적인 list결과
 ```
 {
     "result": {
@@ -13,7 +13,7 @@
     "error": {}
 }
 ```
-②正常的单值结果
+②정상적인 single 값 결과
 
 ```
 {
@@ -24,7 +24,7 @@
     "error": {}
 }
 ```
-③非正常结果
+③비정상 결과
 
 ```
 {
@@ -37,8 +37,8 @@
     }
 }
 ```
-### 2 主要API 列表
-### 1.上传图片
+### 2 주요 API  list
+### 1.이미지 업로드
 * Method: POST
 * URL: https://staging.api.fplusai.com/v1/images
 * BODY: fileList
@@ -63,7 +63,7 @@
   "error": {}
 }
 ```
-### 2.创建任务
+### 2. TASK 신규추가
 * Method: POST
 * URL: https://staging.api.fplusai.com/v1/tasks
 * BODY: 
@@ -100,7 +100,7 @@
   "error": {}
 }
 ```
-### 3.查询任务状态（当任务状态为done，表示图片识别完成）
+### 3.task 상태 조회（상태값이 done인 경우，이미지 실행 완성 표시）
 * Method: GET
 * URL: https://staging.api.fplusai.com/v1/tasks/{id}
 * ResponseCode：200
@@ -127,7 +127,7 @@
 }
 ```
 
-### 4.查询图片详细分类
+### 4.이미지 상세분류 조회
 * Method: GET
 * URL: https://staging.api.fplusai.com/v1/tasks/{id}/classify
 * ResponseCode：200
@@ -164,4 +164,4 @@
   "error": {}
 }
 ```
-另外：若查询图片详细分类需要分页，请参考https://staging.api.fplusai.com/v1/tasks/{id}/classify?limit=XX&offset=XX
+별첨：이미지 상세분류 조회시 페이징 필요 할 경우,https://staging.api.fplusai.com/v1/tasks/{id}/classify?limit=XX&offset=XX 참조하시기 바람.
