@@ -151,12 +151,20 @@
           "createdAt": "2019-03-28T20:31:22Z"
         },
         "t1": "XXX",
-        "t2": " XXX",
-        "t3": " XXX",
+        "t2": "XXX",
+        "t3": "XXX",
+        "pattern": "XXX",
+        "fg": "XXX",
+        "collarNeck": "XXX",
+        "fit": "XXX",
+        "style": "XXX",
+        "trendPoint": "XXX",
+        "color": "XXX",
+        "position": "XXX",
         "execType": "all",
         "interval": XXX
-        },
-        ...
+      },
+      ...
     ],
     "totalCount": 10
   },
